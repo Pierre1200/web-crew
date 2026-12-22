@@ -8,9 +8,7 @@ proposer quoi que ce soit.
 
 ## Qui travaille ici
 
-Pierre, 41 ans, en reconversion, quelques mois de Python derrière lui, un passé
-en C. Il cherche une alternance. Il développe web-crew pour de vrais clients
-payants : deux sites en cours, un près du déploiement.
+Pierre, en reconversion, quelques mois de Python derrière lui, un passé en C.
 
 **Règles permanentes, sans exception :**
 
